@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="de">
 <meta charset="utf-8">
-<title>Abmelde-Assistent (PowerShell) – Sitzungen domänenweit abmelden</title>
 
 <!--
   README als HTML – für GitHub geeignet (keine externen Skripte, nur pures HTML).
